@@ -1,0 +1,19 @@
+station_name,line,current_lat,current_lon,reason,lat,lon
+Noida Sector 34,Blue,28.4808629,77.0848883,placeholder coordinates,28.58034392,77.36449949
+Noida Sector 61,Blue,28.4808629,77.0848883,placeholder coordinates,28.59770636,77.37234728
+Noida Sector 59,Blue,28.4808629,77.0848883,placeholder coordinates,28.60665433,77.37380251
+Noida Sector 62,Blue,28.4808629,77.0848883,placeholder coordinates,28.61716555,77.37360567
+Sector 55-66,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.43521681,77.10403254
+Sector 54 Chowk,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.4331,77.10492119
+Sector 53-54,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.44668184,77.10053257
+Sector 42-43,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.45766581,77.09707411
+DLF Phase 1,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.47169073,77.0939599
+DLF Phase 2,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.48772184,77.09292624
+Belvedere Towers,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.49189459,77.08823609
+Cyber City,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.49815821,77.08705992
+Moulsari Avenue,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.50104489,77.09453702
+DLF Phase 3,Rapid Metro,28.4936,77.0935,placeholder coordinates,28.49416718,77.09349308
+Shiv Vihar,Pink,28.61753755,77.03543017,inconsistent with the rest of the line,28.72180038,77.28948844
+Delta 1 Greater Noida,Aqua,28.474388,77.50399,placeholder coordinates,28.4789537,77.52609635
+GNIDA Office,Aqua,28.474388,77.50399,placeholder coordinates,28.48467155,77.53653712
+Depot Greater Noida,Aqua,28.474388,77.50399,placeholder coordinates,28.48622882,77.55312952
