@@ -27,6 +27,11 @@ Source: Kaggle "Delhi Metro Dataset" (arunjangir245), 285 rows.
 
 **Result:** 285 rows, 257 unique stations, 25 interchange hubs, 272 edges.
 
+## Scope and cost function (Step 1)
+- **Best route:** least travel time. Time = track distance / average metro speed, plus a penalty of about 5 minutes for each interchange.
+- **Features:** source and destination input, station-by-station route, number of stops, number of interchanges, total time, and the line for each segment. Fare is optional.
+- **Data provided:** distances between stations (not times), so travel time is calculated from distance. The average speed is set in the cost function by the graph module.
+
 ## Notes for the graph module
 - Use `(station_name, line)` as nodes. Yamuna Bank and Ashok Park Main appear on both a main line and its branch. They are one station, so no transfer penalty.
 - Transfer edges are not included. Build them from `interchanges.csv`, linking stations through `hub`.
