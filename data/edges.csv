@@ -1,0 +1,273 @@
+from_station,to_station,line,branch,dist_km,straight_km,warn
+Noida Sector 51,Noida Sector 50,Aqua,main,1.3,1.14,0
+Noida Sector 50,Noida Sector 76,Aqua,main,1.0,0.88,0
+Noida Sector 76,Noida Sector 101,Aqua,main,1.1,1.39,0
+Noida Sector 101,Noida Sector 81,Aqua,main,0.9,0.85,0
+Noida Sector 81,NSEZ Noida,Aqua,main,2.0,1.9,0
+NSEZ Noida,Noida Sector 83,Aqua,main,1.1,1.04,0
+Noida Sector 83,Noida Sector 137,Aqua,main,1.5,2.03,0
+Noida Sector 137,Noida Sector 142,Aqua,main,1.6,1.13,0
+Noida Sector 142,Noida Sector 143,Aqua,main,1.0,0.7,0
+Noida Sector 143,Noida Sector 144,Aqua,main,1.4,1.25,0
+Noida Sector 144,Noida Sector 145,Aqua,main,1.2,1.07,0
+Noida Sector 145,Noida Sector 146,Aqua,main,1.7,1.52,0
+Noida Sector 146,Noida Sector 147,Aqua,main,1.5,1.34,0
+Noida Sector 147,Noida Sector 148,Aqua,main,1.6,1.43,0
+Noida Sector 148,Knowledge Park II,Aqua,main,2.5,2.23,0
+Knowledge Park II,Pari Chowk Greater Noida,Aqua,main,1.1,1.05,0
+Pari Chowk Greater Noida,Alpha 1 Greater Noida,Aqua,main,0.9,0.97,0
+Alpha 1 Greater Noida,Delta 1 Greater Noida,Aqua,main,1.5,1.59,0
+Delta 1 Greater Noida,GNIDA Office,Aqua,main,1.3,1.2,0
+GNIDA Office,Depot Greater Noida,Aqua,main,0.9,1.63,1
+Yamuna Bank,Laxmi Nagar,Blue,Vaishali,1.3,1.24,0
+Laxmi Nagar,Nirman Vihar,Blue,Vaishali,1.1,1.13,0
+Nirman Vihar,Preet Vihar,Blue,Vaishali,1.0,1.01,0
+Preet Vihar,Karkar Duma,Blue,Vaishali,1.2,1.24,0
+Karkar Duma,Anand Vihar,Blue,Vaishali,1.1,1.03,0
+Anand Vihar,Kaushambi,Blue,Vaishali,0.8,0.83,0
+Kaushambi,Vaishali,Blue,Vaishali,1.6,1.59,0
+Dwarka Sector 21,Dwarka Sector 8,Blue,main,1.7,1.74,0
+Dwarka Sector 8,Dwarka Sector 9,Blue,main,1.0,1.03,0
+Dwarka Sector 9,Dwarka Sector 10,Blue,main,1.1,0.99,0
+Dwarka Sector 10,Dwarka Sector 11,Blue,main,1.0,0.98,0
+Dwarka Sector 11,Dwarka Sector 12,Blue,main,1.0,1.07,0
+Dwarka Sector 12,Dwarka Sector 13,Blue,main,0.9,0.89,0
+Dwarka Sector 13,Dwarka Sector 14,Blue,main,0.9,0.91,0
+Dwarka Sector 14,Dwarka,Blue,main,1.5,1.54,0
+Dwarka,Dwarka Mor,Blue,main,1.1,1.18,0
+Dwarka Mor,Nawada,Blue,main,1.2,1.16,0
+Nawada,Uttam Nagar West,Blue,main,1.0,2.03,1
+Uttam Nagar West,Uttam Nagar East,Blue,main,1.0,0.98,0
+Uttam Nagar East,Janak Puri West,Blue,main,1.3,2.29,1
+Janak Puri West,Janak Puri East,Blue,main,1.0,0.97,0
+Janak Puri East,Tilak Nagar,Blue,main,1.0,1.03,0
+Tilak Nagar,Subhash Nagar,Blue,main,0.9,0.93,0
+Subhash Nagar,Tagore Garden,Blue,main,0.9,0.86,0
+Tagore Garden,Rajouri Garden,Blue,main,1.1,1.12,0
+Rajouri Garden,Ramesh Nagar,Blue,main,1.0,0.97,0
+Ramesh Nagar,Moti Nagar,Blue,main,1.2,1.2,0
+Moti Nagar,Kirti Nagar,Blue,main,1.0,0.82,0
+Kirti Nagar,Shadipur,Blue,main,0.7,0.88,0
+Shadipur,Patel Nagar,Blue,main,1.3,1.31,0
+Patel Nagar,Rajendra Place,Blue,main,0.9,0.91,0
+Rajendra Place,Karol Bagh,Blue,main,1.0,1.03,0
+Karol Bagh,Jhandewalan,Blue,main,1.2,1.11,0
+Jhandewalan,R K Ashram Marg,Blue,main,1.0,1.0,0
+R K Ashram Marg,Rajiv Chowk,Blue,main,1.2,1.2,0
+Rajiv Chowk,Barakhamba,Blue,main,0.7,0.67,0
+Barakhamba,Mandi House,Blue,main,1.0,1.06,0
+Mandi House,Supreme Court (Pragati Maidan),Blue,main,0.8,0.86,0
+Supreme Court (Pragati Maidan),Indraprastha,Blue,main,0.8,0.79,0
+Indraprastha,Yamuna Bank,Blue,main,1.8,1.78,0
+Yamuna Bank,Akshardham,Blue,main,1.3,1.2,0
+Akshardham,Mayur Vihar Phase-1,Blue,main,1.8,2.17,0
+Mayur Vihar Phase-1,Mayur Vihar Extention,Blue,main,1.2,1.14,0
+Mayur Vihar Extention,New Ashok Nagar,Blue,main,0.9,0.92,0
+New Ashok Nagar,Noida Sector 15,Blue,main,1.0,1.02,0
+Noida Sector 15,Noida Sector 16,Blue,main,1.1,0.98,0
+Noida Sector 16,Noida Sector 18,Blue,main,1.1,1.17,0
+Noida Sector 18,Botanical Garden,Blue,main,1.1,1.09,0
+Botanical Garden,Golf Course,Blue,main,1.2,1.2,0
+Golf Course,Noida City Center,Blue,main,1.3,1.29,0
+Noida City Center,Noida Sector 34,Blue,main,0.9,1.04,0
+Noida Sector 34,Noida Sector 52,Blue,main,1.2,1.21,0
+Noida Sector 52,Noida Sector 61,Blue,main,1.2,1.37,0
+Noida Sector 61,Noida Sector 59,Blue,main,1.0,1.01,0
+Noida Sector 59,Noida Sector 62,Blue,main,1.2,1.17,0
+Dwarka,Nangli,Gray,main,1.5,1.14,0
+Nangli,Najafgarh,Gray,main,2.4,2.79,0
+Ashok Park Main,Satguru Ram Singh Marg,Green,Kirti Nagar,1.1,1.78,1
+Satguru Ram Singh Marg,Kirti Nagar,Green,Kirti Nagar,1.0,0.97,0
+Inderlok,Ashok Park Main,Green,main,1.4,1.44,0
+Ashok Park Main,Punjabi Bagh,Green,main,0.9,0.9,0
+Punjabi Bagh,Shivaji Park,Green,main,1.6,1.54,0
+Shivaji Park,Madipur,Green,main,1.1,1.1,0
+Madipur,Paschim Vihar (East),Green,main,0.7,0.72,0
+Paschim Vihar (East),Paschim Vihar (West),Green,main,1.0,0.99,0
+Paschim Vihar (West),Peera Garhi,Green,main,0.9,0.95,0
+Peera Garhi,Udyog Nagar,Green,main,1.2,1.16,0
+Udyog Nagar,Maharaja Surajmal Stadium,Green,main,0.7,0.68,0
+Maharaja Surajmal Stadium,Nangloi,Green,main,0.8,0.89,0
+Nangloi,Nangloi Railway Station,Green,main,0.9,0.85,0
+Nangloi Railway Station,Rajdhani Park,Green,main,1.2,1.19,0
+Rajdhani Park,Mundka,Green,main,1.3,1.22,0
+Mundka,Mundka Industrial Area (MIA),Green,main,1.3,1.39,0
+Mundka Industrial Area (MIA),Ghevra Metro station,Green,main,2.1,2.06,0
+Ghevra Metro station,Tikri Kalan,Green,main,1.8,1.86,0
+Tikri Kalan,Tikri Border,Green,main,1.3,1.29,0
+Tikri Border,Pandit Shree Ram Sharma,Green,main,1.3,1.26,0
+Pandit Shree Ram Sharma,Bahdurgarh City,Green,main,1.5,1.54,0
+Bahdurgarh City,Brigadier Hoshiar Singh,Green,main,1.8,1.75,0
+Janak Puri West,Dabri Mor - Janakpuri South,Magenta,main,2.0,1.63,0
+Dabri Mor - Janakpuri South,Dashrath Puri,Magenta,main,1.1,1.57,0
+Dashrath Puri,Palam,Magenta,main,1.5,1.11,0
+Palam,Sadar Bazaar Cantonment,Magenta,main,2.6,2.87,0
+Sadar Bazaar Cantonment,Terminal 1 IGI Airport,Magenta,main,1.7,1.88,0
+Terminal 1 IGI Airport,Shankar Vihar,Magenta,main,1.8,1.99,0
+Shankar Vihar,Vasant Vihar,Magenta,main,2.1,2.09,0
+Vasant Vihar,Munirka,Magenta,main,1.2,1.19,0
+Munirka,RK Puram,Magenta,main,1.4,1.38,0
+RK Puram,IIT Delhi,Magenta,main,0.9,0.89,0
+IIT Delhi,Hauz Khas,Magenta,main,1.2,1.65,0
+Hauz Khas,Panchsheel Park,Magenta,main,1.5,0.73,0
+Panchsheel Park,Chirag Delhi,Magenta,main,0.9,1.48,0
+Chirag Delhi,Greater Kailash,Magenta,main,0.9,1.1,0
+Greater Kailash,Nehru Enclave,Magenta,main,1.3,1.36,0
+Nehru Enclave,Kalkaji Mandir,Magenta,main,0.9,0.99,0
+Kalkaji Mandir,Okhla NSIC,Magenta,main,0.8,0.66,0
+Okhla NSIC,Sukhdev Vihar,Magenta,main,1.1,1.14,0
+Sukhdev Vihar,Jamia Millia Islamia,Magenta,main,1.2,0.63,0
+Jamia Millia Islamia,Okhla Vihar,Magenta,main,0.5,1.1,1
+Okhla Vihar,Jasola Vihar Shaheen Bagh,Magenta,main,1.8,1.78,0
+Jasola Vihar Shaheen Bagh,Kalindi Kunj,Magenta,main,1.4,0.91,0
+Kalindi Kunj,Okhla Bird Sanctuary,Magenta,main,1.6,1.75,0
+Okhla Bird Sanctuary,Botanical Garden,Magenta,main,1.7,1.74,0
+New Delhi,Shivaji Stadium,Orange,main,1.9,1.82,0
+Shivaji Stadium,Dhaula Kuan,Orange,main,6.4,6.43,0
+Dhaula Kuan,Delhi Aerocity,Orange,main,6.2,6.21,0
+Delhi Aerocity,IGI Airport,Orange,main,3.4,3.46,0
+IGI Airport,Dwarka Sector 21,Orange,main,2.9,2.82,0
+Majlis Park,Azadpur,Pink,main,2.1,1.97,0
+Azadpur,Shalimar Bagh,Pink,main,1.6,2.64,1
+Shalimar Bagh,Netaji Subash Place,Pink,main,1.4,2.39,1
+Netaji Subash Place,Shakurpur,Pink,main,1.2,1.18,0
+Shakurpur,Punjabi Bagh West,Pink,main,1.4,1.87,0
+Punjabi Bagh West,Esi Basai Darapur,Pink,main,2.5,1.99,0
+Esi Basai Darapur,Rajouri Garden,Pink,main,1.1,2.08,1
+Rajouri Garden,Maya Puri,Pink,main,1.5,1.44,0
+Maya Puri,Naraina Vihar,Pink,main,1.5,2.2,0
+Naraina Vihar,Delhi Cantt,Pink,main,1.8,2.64,0
+Delhi Cantt,Durgabai Deshmukh South Campus,Pink,main,3.6,3.37,0
+Durgabai Deshmukh South Campus,Sir Vishweshwaraiah Moti Bagh,Pink,main,1.3,1.38,0
+Sir Vishweshwaraiah Moti Bagh,Bhikaji Cama Place,Pink,main,1.6,1.62,0
+Bhikaji Cama Place,Sarojini Nagar,Pink,main,1.2,1.07,0
+Sarojini Nagar,Dilli Haat INA,Pink,main,1.1,1.45,0
+Dilli Haat INA,South Extension,Pink,main,1.2,1.11,0
+South Extension,Lajpat Nagar,Pink,main,1.6,1.48,0
+Lajpat Nagar,Vinobapuri,Pink,main,1.4,1.31,0
+Vinobapuri,Ashram,Pink,main,1.2,1.1,0
+Ashram,Sarai Kale Khan Hazrat Nizamuddin,Pink,main,1.9,1.82,0
+Sarai Kale Khan Hazrat Nizamuddin,Mayur Vihar Phase-1,Pink,main,3.6,3.8,0
+Mayur Vihar Phase-1,Mayur Vihar Pocket I,Pink,main,0.8,0.67,0
+Mayur Vihar Pocket I,Trilokpuri Sanjay Lake,Pink,main,1.3,1.3,0
+Trilokpuri Sanjay Lake,Vinod Nagar East,Pink,main,0.8,0.81,0
+Vinod Nagar East,Mandawali - West Vinod Nagar,Pink,main,0.6,0.56,0
+Mandawali - West Vinod Nagar,IP Extension,Pink,main,1.0,0.71,0
+IP Extension,Anand Vihar,Pink,main,1.6,2.13,0
+Anand Vihar,Karkar Duma,Pink,main,1.0,1.18,0
+Karkar Duma,Karkarduma Court,Pink,main,1.1,1.13,0
+Karkarduma Court,Krishna Nagar,Pink,main,0.7,0.72,0
+Krishna Nagar,East Azad Nagar,Pink,main,1.0,0.92,0
+East Azad Nagar,Welcome,Pink,main,1.1,1.06,0
+Welcome,Jaffrabad,Pink,main,1.2,1.24,0
+Jaffrabad,Maujpur,Pink,main,1.1,1.14,0
+Maujpur,Gokulpuri,Pink,main,1.3,1.33,0
+Gokulpuri,Johri Enclave,Pink,main,1.3,1.16,0
+Johri Enclave,Shiv Vihar,Pink,main,0.9,1.04,0
+Sector 55-66,Sector 54 Chowk,Rapid Metro,main,1.1,0.25,0
+Sector 54 Chowk,Sector 53-54,Rapid Metro,main,1.5,1.57,0
+Sector 53-54,Sector 42-43,Rapid Metro,main,1.3,1.27,0
+Sector 42-43,DLF Phase 1,Rapid Metro,main,1.6,1.59,0
+DLF Phase 1,Sikandarpur,Rapid Metro,main,1.1,1.14,0
+Sikandarpur,DLF Phase 2,Rapid Metro,main,0.7,0.66,0
+DLF Phase 2,Belvedere Towers,Rapid Metro,main,0.7,0.65,0
+Belvedere Towers,Cyber City,Rapid Metro,main,0.6,0.71,0
+Cyber City,Moulsari Avenue,Rapid Metro,main,0.6,0.8,0
+Moulsari Avenue,DLF Phase 3,Rapid Metro,main,0.8,0.77,0
+Shaheed Sthal,Hindon River,Red,main,1.0,0.97,0
+Hindon River,Arthala,Red,main,1.5,1.45,0
+Arthala,Mohan Nagar,Red,main,0.7,0.72,0
+Mohan Nagar,Shyam park,Red,main,1.3,1.34,0
+Shyam park,Major Mohit Sharma,Red,main,1.2,1.23,0
+Major Mohit Sharma,Raj Bagh,Red,main,1.2,1.16,0
+Raj Bagh,Shaheed Nagar,Red,main,1.3,1.26,0
+Shaheed Nagar,Dilshad Garden,Red,main,1.2,1.16,0
+Dilshad Garden,Jhil Mil,Red,main,0.9,0.88,0
+Jhil Mil,Mansarovar Park,Red,main,1.1,1.12,0
+Mansarovar Park,Shahdara,Red,main,1.1,1.13,0
+Shahdara,Welcome,Red,main,1.2,1.19,0
+Welcome,Seelampur,Red,main,1.1,1.08,0
+Seelampur,Shastri Park,Red,main,1.6,1.65,0
+Shastri Park,Kashmere Gate,Red,main,2.1,2.12,0
+Kashmere Gate,Tis Hazari,Red,main,1.2,1.14,0
+Tis Hazari,Pul Bangash,Red,main,0.9,0.91,0
+Pul Bangash,Pratap Nagar,Red,main,0.8,0.82,0
+Pratap Nagar,Shastri Nagar,Red,main,1.7,1.71,0
+Shastri Nagar,Inderlok,Red,main,1.2,1.2,0
+Inderlok,Kanhaiya Nagar,Red,main,1.2,1.16,0
+Kanhaiya Nagar,Keshav Puram,Red,main,0.7,0.77,0
+Keshav Puram,Netaji Subash Place,Red,main,1.2,1.2,0
+Netaji Subash Place,Kohat Enclave,Red,main,1.2,1.2,0
+Kohat Enclave,Pitam Pura,Red,main,1.0,0.96,0
+Pitam Pura,Rohini East,Red,main,0.8,0.79,0
+Rohini East,Rohini West,Red,main,1.3,1.36,0
+Rohini West,Rithala,Red,main,1.0,0.98,0
+Kashmere Gate,Lal Quila,Violet,main,1.5,1.41,0
+Lal Quila,Jama Masjid,Violet,main,0.8,0.75,0
+Jama Masjid,Delhi Gate,Violet,main,1.4,1.24,0
+Delhi Gate,ITO,Violet,main,1.3,0.97,0
+ITO,Mandi House,Violet,main,0.8,0.9,0
+Mandi House,Janpath,Violet,main,1.4,2.43,1
+Janpath,Central Secretariat,Violet,main,1.3,0.89,0
+Central Secretariat,Khan Market,Violet,main,2.1,2.08,0
+Khan Market,Jawaharlal Nehru Stadium,Violet,main,1.4,1.46,0
+Jawaharlal Nehru Stadium,Jangpura,Violet,main,0.9,0.8,0
+Jangpura,Lajpat Nagar,Violet,main,1.5,1.51,0
+Lajpat Nagar,Moolchand,Violet,main,0.7,0.77,0
+Moolchand,Kailash Colony,Violet,main,1.3,1.25,0
+Kailash Colony,Nehru Place,Violet,main,1.0,1.02,0
+Nehru Place,Kalkaji Mandir,Violet,main,0.8,0.68,0
+Kalkaji Mandir,Govind Puri,Violet,main,0.7,0.83,0
+Govind Puri,Okhla,Violet,main,1.1,1.09,0
+Okhla,Jasola,Violet,main,0.9,0.95,0
+Jasola,Sarita Vihar,Violet,main,1.2,1.16,0
+Sarita Vihar,Mohan Estate,Violet,main,1.2,1.18,0
+Mohan Estate,Tughlakabad,Violet,main,1.9,1.95,0
+Tughlakabad,Badarpur Border,Violet,main,1.1,1.09,0
+Badarpur Border,Sarai,Violet,main,2.5,2.86,0
+Sarai,N.H.P.C. Chowk,Violet,main,1.6,1.83,0
+N.H.P.C. Chowk,Mewala Maharajpur,Violet,main,0.9,1.03,0
+Mewala Maharajpur,Sector 28 Faridabad,Violet,main,1.2,0.93,0
+Sector 28 Faridabad,Badkal Mor,Violet,main,1.7,1.32,0
+Badkal Mor,Old Faridabad,Violet,main,1.2,1.21,0
+Old Faridabad,Neelam Chowk Ajronda,Violet,main,1.6,1.61,0
+Neelam Chowk Ajronda,Bata Chowk,Violet,main,1.3,1.3,0
+Bata Chowk,Escorts Mujesar,Violet,main,1.8,1.74,0
+Escorts Mujesar,Sant Surdas - Sihi,Violet,main,1.7,1.74,0
+Sant Surdas - Sihi,Raja Nahar Singh,Violet,main,1.7,1.63,0
+Samaypur Badli,Rohini Sector 18-19,Yellow,main,0.8,0.71,0
+Rohini Sector 18-19,Haiderpur Badli Mor,Yellow,main,1.3,1.31,0
+Haiderpur Badli Mor,Jahangirpuri,Yellow,main,1.3,1.38,0
+Jahangirpuri,Adarsh Nagar,Yellow,main,1.3,1.3,0
+Adarsh Nagar,Azadpur,Yellow,main,1.5,1.44,0
+Azadpur,Model Town,Yellow,main,1.4,1.36,0
+Model Town,Guru Tegh Bahadur Nagar,Yellow,main,1.4,1.43,0
+Guru Tegh Bahadur Nagar,Vishwavidyalaya,Yellow,main,0.8,0.82,0
+Vishwavidyalaya,Vidhan Sabha,Yellow,main,1.0,0.99,0
+Vidhan Sabha,Civil Lines,Yellow,main,1.3,1.29,0
+Civil Lines,Kashmere Gate,Yellow,main,1.1,1.08,0
+Kashmere Gate,Chandni Chowk,Yellow,main,1.1,1.09,0
+Chandni Chowk,Chawri Bazar,Yellow,main,1.0,1.02,0
+Chawri Bazar,New Delhi,Yellow,main,0.8,0.84,0
+New Delhi,Rajiv Chowk,Yellow,main,1.1,1.18,0
+Rajiv Chowk,Patel Chowk,Yellow,main,1.3,1.18,0
+Patel Chowk,Central Secretariat,Yellow,main,0.9,0.93,0
+Central Secretariat,Udyog Bhawan,Yellow,main,0.3,0.34,0
+Udyog Bhawan,Lok Kalyan Marg,Yellow,main,1.6,1.6,0
+Lok Kalyan Marg,Jor Bagh,Yellow,main,1.2,1.14,0
+Jor Bagh,Dilli Haat INA,Yellow,main,1.3,1.34,0
+Dilli Haat INA,Aiims,Yellow,main,0.8,0.72,0
+Aiims,Green Park,Yellow,main,1.0,1.02,0
+Green Park,Hauz Khas,Yellow,main,1.8,1.83,0
+Hauz Khas,Malviya Nagar,Yellow,main,1.7,1.71,0
+Malviya Nagar,Saket,Yellow,main,0.9,0.92,0
+Saket,Qutab Minar,Yellow,main,1.7,1.68,0
+Qutab Minar,Chhattarpur,Yellow,main,1.3,1.34,0
+Chhattarpur,Sultanpur,Yellow,main,1.6,1.54,0
+Sultanpur,Ghitorni,Yellow,main,1.3,1.35,0
+Ghitorni,Arjan Garh,Yellow,main,2.7,2.71,0
+Arjan Garh,Guru Dronacharya,Yellow,main,2.3,2.3,0
+Guru Dronacharya,Sikandarpur,Yellow,main,1.0,0.97,0
+Sikandarpur,MG Road,Yellow,main,1.2,1.23,0
+MG Road,IFFCO Chowk,Yellow,main,1.1,1.16,0
+IFFCO Chowk,Huda City Centre,Yellow,main,1.5,1.43,0
