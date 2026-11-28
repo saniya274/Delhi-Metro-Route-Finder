@@ -92,3 +92,72 @@ Run `python test_graph.py`. It checks two-way edges, interchanges, network conne
 - Speeds and transfer time are estimates, not official timings.
 - Waiting time at the starting station is not included.
 - Some coordinates are estimated, which can affect how efficient the heuristic is.
+  
+
+# Search Algorithms (Member 3 - Sharvi)
+
+This module (`astar.py`) finds routes on the graph from `graph.py` using A*, Dijkstra and BFS, and compares them (Steps 5 and 6).
+
+## Algorithms
+- **A\*** uses f(n) = g(n) + h(n), with h from `make_heuristic` (haversine distance / max speed). Because h is admissible and consistent, A* returns the least-time route.
+- **Dijkstra** runs the same code as A* with h = 0, so the comparison is fair.
+- **BFS** finds the route with the fewest edges and ignores travel time. It is included only for comparison and is not optimal for time.
+- Search starts from **all** nodes of the source station at cost 0 and stops at **any** node of the destination station.
+- A closed set is used, which is safe because the heuristic is consistent.
+- A counter is used as a heap tie-breaker so `heapq` never compares nodes when f values are equal.
+
+## Functions
+| Function | Purpose |
+|---|---|
+| `find_route(graph, stations, source, destination, algo="astar")` | Main entry point. `algo` is `"astar"`, `"dijkstra"` or `"bfs"` |
+| `_best_first(graph, starts, goals, h)` | Generic A* (Dijkstra when h = 0) |
+| `_bfs(graph, starts, goals)` | Breadth-first search |
+| `_build_result(...)` | Rebuilds the path and computes the summary |
+
+## Usage
+```python
+from graph import *
+from astar import find_route
+
+stations = load_stations()
+graph = build_graph()
+result = find_route(graph, stations, "Rajiv Chowk", "Mandi House")
+
+if result["found"]:
+    print(result["total_time_min"], result["stops"], result["interchanges"])
+    for a, b, line, minutes in result["segments"]:
+        print(f"{a[0]} -> {b[0]} [{line}] {minutes:.1f} min")
+```
+An unknown or misspelled station name raises an error from `station_nodes`, so the UI should wrap the call in `try/except`.
+
+## Result dictionary
+| Key | Meaning |
+|---|---|
+| `found` | `True` if a route exists |
+| `path` | List of `(station, line)` nodes from source to destination |
+| `segments` | List of `(from_node, to_node, line, minutes)`; `line` is `"Transfer"` for a line change |
+| `total_time_min` | Total time in minutes, including transfer penalties |
+| `stops` | Number of station-to-station rides |
+| `interchanges` | Number of line changes |
+| `nodes_explored` | Nodes expanded by the search |
+| `runtime_ms` | Search time in milliseconds |
+
+If `found` is `False`, only `nodes_explored` and `runtime_ms` are present.
+
+## Comparison results
+Tested on 102 station pairs (2 fixed pairs and 100 random pairs, seed 42). Runtime is the average of 10 runs per pair. Full data is in `comparison_results.csv` and the chart is `nodes_explored.png`.
+
+| Metric | A* | Dijkstra | BFS |
+|---|---|---|---|
+| Avg nodes explored | 100.7 | 142.3 | 141.7 |
+| Avg runtime (ms) | 0.98 | 0.21 | 0.08 |
+
+- A* and Dijkstra gave the same travel time on all 102 routes, which confirms A* is optimal.
+- A* explores about **29% fewer nodes** than Dijkstra.
+- BFS gave a slower route on about **24.5%** of pairs, because it minimizes edges, not minutes.
+- On this small graph (283 nodes), A* is not faster in runtime. The haversine calculation at each node costs more than the nodes it saves. The benefit would grow on larger networks.
+
+## Limitations
+- Runtime differences are small (under 1 ms), so they are sensitive to the machine.
+- Times depend on Member 2's assumed speeds and the 5-minute transfer penalty, not official DMRC timings.
+- Waiting time at the starting station is not included.
