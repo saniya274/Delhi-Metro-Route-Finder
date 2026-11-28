@@ -1,7 +1,7 @@
 # Delhi-Metro-Route-Finder
 Delhi Metro Route Finder using A* Search Algorithm
 
-# Delhi Metro Data (Member 1)
+# Delhi Metro Data (Member 1 - Saniya)
 
 Cleaned Delhi Metro network data for the A* route finder.
 Source: Kaggle "Delhi Metro Dataset" (arunjangir245), 285 rows.
@@ -34,8 +34,61 @@ Source: Kaggle "Delhi Metro Dataset" (arunjangir245), 285 rows.
 
 ## Notes for the graph module
 - Use `(station_name, line)` as nodes. Yamuna Bank and Ashok Park Main appear on both a main line and its branch. They are one station, so no transfer penalty.
-- Transfer edges are not included. Build them from `interchanges.csv`, linking stations through `hub`.
-- Use a max speed of at least 100 km/h in the heuristic, so the Airport Express line stays admissible.
+- Transfer edges are not included. `graph.py` builds them using the `hub` column in `stations.csv`.
+- The heuristic's max speed is calculated from the data (about 72 km/h), which keeps it admissible for all lines, including Airport Express.
 
 ## Limitations
 Interpolated and manual coordinates are estimates, good enough for a straight-line heuristic. Travel time and fares are not included.
+
+
+
+# Graph and Heuristic (Member 2 - Tanmayi Bandaru)
+
+This module (`graph.py`) turns the cleaned data into a weighted graph and provides the heuristic for A* (Steps 3 and 4).
+
+## Graph design
+- Each node is a `(station_name, line)` pair, so an interchange has one node per line.
+- The graph is an adjacency list: `graph[node] = [(next_node, minutes, line), ...]`.
+- Every track section can be travelled in both directions.
+- Network size: 259 station names, 283 nodes and 598 directed edges (544 ride, 54 transfer).
+- Yamuna Bank and Ashok Park Main join a main line to its branch with no transfer penalty.
+
+## Cost function
+- Ride time (minutes) = distance (km) / speed (km/h) × 60.
+- Assumed speed: 33 km/h for all lines except Orange (Airport Express), which uses 60 km/h.
+- Changing lines costs 5 minutes and is labelled `Transfer`.
+- Interchanges are linked using the `hub` column, which also covers stations with two names (Noida Sector 51/52 and Dhaula Kuan).
+
+## Heuristic
+- h(n) = haversine distance from n to the destination / maximum effective speed.
+- The maximum effective speed is calculated from all edges (about 72 km/h).
+- No edge covers straight-line distance faster than this, so the heuristic is admissible and consistent.
+
+## Functions
+| Function | Purpose |
+|---|---|
+| `load_stations()` | Returns the coordinates of each station |
+| `build_graph()` | Builds the adjacency list |
+| `station_nodes(graph, name)` | Returns all nodes for a station; rejects unknown names |
+| `haversine_km(p, q)` | Straight-line distance between two points |
+| `make_heuristic(graph, stations, destination)` | Returns h(node) |
+
+## Usage
+```python
+from graph import *
+
+stations = load_stations()
+graph = build_graph()
+starts = station_nodes(graph, "Rajiv Chowk")
+goals = station_nodes(graph, "Mandi House")
+h = make_heuristic(graph, stations, "Mandi House")
+```
+A* should start from all start nodes at cost 0 and stop at any goal node.
+
+## Testing
+Run `python test_graph.py`. It checks two-way edges, interchanges, network connectivity, rejection of a misspelled name, and that the heuristic is admissible and consistent for every destination.
+
+## Limitations
+- Speeds and transfer time are estimates, not official timings.
+- Waiting time at the starting station is not included.
+- Some coordinates are estimated, which can affect how efficient the heuristic is.
